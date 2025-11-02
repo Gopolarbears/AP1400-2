@@ -1,6 +1,6 @@
 CMakeFiles/main.dir/src/main.cpp.o: \
- /home/buxiangqi/AP1400-2-HW1/src/main.cpp /usr/include/stdc-predef.h \
- /usr/include/c++/11/iostream \
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/main.cpp \
+ /usr/include/stdc-predef.h /usr/include/c++/11/iostream \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -256,4 +256,4 @@ CMakeFiles/main.dir/src/main.cpp.o: \
  /usr/local/include/gtest/gtest-typed-test.h \
  /usr/local/include/gtest/gtest_pred_impl.h \
  /usr/local/include/gtest/gtest_prod.h \
- /home/buxiangqi/AP1400-2-HW1/include/hw1.h
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/include/hw1.h

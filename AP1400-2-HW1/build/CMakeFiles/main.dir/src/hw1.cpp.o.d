@@ -1,7 +1,8 @@
 CMakeFiles/main.dir/src/hw1.cpp.o: \
- /home/buxiangqi/AP1400-2-HW1/src/hw1.cpp /usr/include/stdc-predef.h \
- /home/buxiangqi/AP1400-2-HW1/include/hw1.h /usr/include/c++/11/vector \
- /usr/include/c++/11/bits/stl_algobase.h \
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/hw1.cpp \
+ /usr/include/stdc-predef.h \
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/include/hw1.h \
+ /usr/include/c++/11/vector /usr/include/c++/11/bits/stl_algobase.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/11/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \

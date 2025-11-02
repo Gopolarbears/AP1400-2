@@ -11,7 +11,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/buxiangqi/AP1400-2-HW1/build"
+			"value" : "/home/buxiangqi/AP1400-2/AP1400-2-HW1/build"
 		},
 		{
 			"name" : "AP_IS_TOP_LEVEL",
@@ -35,7 +35,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/buxiangqi/AP1400-2-HW1"
+			"value" : "/home/buxiangqi/AP1400-2/AP1400-2-HW1"
 		},
 		{
 			"name" : "CMAKE_ADDR2LINE",
@@ -91,7 +91,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/buxiangqi/AP1400-2-HW1/build"
+			"value" : "/home/buxiangqi/AP1400-2/AP1400-2-HW1/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -651,7 +651,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "/home/buxiangqi/AP1400-2-HW1"
+			"value" : "/home/buxiangqi/AP1400-2/AP1400-2-HW1"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",

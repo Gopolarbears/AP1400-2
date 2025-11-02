@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/buxiangqi/AP1400-2-HW1
+CMAKE_SOURCE_DIR = /home/buxiangqi/AP1400-2/AP1400-2-HW1
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/buxiangqi/AP1400-2-HW1/build
+CMAKE_BINARY_DIR = /home/buxiangqi/AP1400-2/AP1400-2-HW1/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/main.dir/depend.make
@@ -72,44 +72,44 @@ include CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/main.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/main.cpp.o: ../src/main.cpp
 CMakeFiles/main.dir/src/main.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/main.dir/src/main.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/main.cpp.o -MF CMakeFiles/main.dir/src/main.cpp.o.d -o CMakeFiles/main.dir/src/main.cpp.o -c /home/buxiangqi/AP1400-2-HW1/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/main.dir/src/main.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/main.cpp.o -MF CMakeFiles/main.dir/src/main.cpp.o.d -o CMakeFiles/main.dir/src/main.cpp.o -c /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/main.cpp
 
 CMakeFiles/main.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/main.dir/src/main.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2-HW1/src/main.cpp > CMakeFiles/main.dir/src/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/main.cpp > CMakeFiles/main.dir/src/main.cpp.i
 
 CMakeFiles/main.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/main.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2-HW1/src/main.cpp -o CMakeFiles/main.dir/src/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/main.cpp -o CMakeFiles/main.dir/src/main.cpp.s
 
 CMakeFiles/main.dir/src/hw1.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/hw1.cpp.o: ../src/hw1.cpp
 CMakeFiles/main.dir/src/hw1.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/hw1.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/hw1.cpp.o -MF CMakeFiles/main.dir/src/hw1.cpp.o.d -o CMakeFiles/main.dir/src/hw1.cpp.o -c /home/buxiangqi/AP1400-2-HW1/src/hw1.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/main.dir/src/hw1.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/hw1.cpp.o -MF CMakeFiles/main.dir/src/hw1.cpp.o.d -o CMakeFiles/main.dir/src/hw1.cpp.o -c /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/hw1.cpp
 
 CMakeFiles/main.dir/src/hw1.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/main.dir/src/hw1.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2-HW1/src/hw1.cpp > CMakeFiles/main.dir/src/hw1.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/hw1.cpp > CMakeFiles/main.dir/src/hw1.cpp.i
 
 CMakeFiles/main.dir/src/hw1.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/hw1.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2-HW1/src/hw1.cpp -o CMakeFiles/main.dir/src/hw1.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/hw1.cpp -o CMakeFiles/main.dir/src/hw1.cpp.s
 
 CMakeFiles/main.dir/src/unit_test.cpp.o: CMakeFiles/main.dir/flags.make
 CMakeFiles/main.dir/src/unit_test.cpp.o: ../src/unit_test.cpp
 CMakeFiles/main.dir/src/unit_test.cpp.o: CMakeFiles/main.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/unit_test.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/unit_test.cpp.o -MF CMakeFiles/main.dir/src/unit_test.cpp.o.d -o CMakeFiles/main.dir/src/unit_test.cpp.o -c /home/buxiangqi/AP1400-2-HW1/src/unit_test.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/buxiangqi/AP1400-2/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/main.dir/src/unit_test.cpp.o"
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/main.dir/src/unit_test.cpp.o -MF CMakeFiles/main.dir/src/unit_test.cpp.o.d -o CMakeFiles/main.dir/src/unit_test.cpp.o -c /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/unit_test.cpp
 
 CMakeFiles/main.dir/src/unit_test.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/main.dir/src/unit_test.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2-HW1/src/unit_test.cpp > CMakeFiles/main.dir/src/unit_test.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/unit_test.cpp > CMakeFiles/main.dir/src/unit_test.cpp.i
 
 CMakeFiles/main.dir/src/unit_test.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/main.dir/src/unit_test.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2-HW1/src/unit_test.cpp -o CMakeFiles/main.dir/src/unit_test.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/unit_test.cpp -o CMakeFiles/main.dir/src/unit_test.cpp.s
 
 # Object files for target main
 main_OBJECTS = \
@@ -127,7 +127,7 @@ main: CMakeFiles/main.dir/build.make
 main: /usr/local/lib/libgtest_main.a
 main: /usr/local/lib/libgtest.a
 main: CMakeFiles/main.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/buxiangqi/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/buxiangqi/AP1400-2/AP1400-2-HW1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable main"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/main.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -139,6 +139,6 @@ CMakeFiles/main.dir/clean:
 .PHONY : CMakeFiles/main.dir/clean
 
 CMakeFiles/main.dir/depend:
-	cd /home/buxiangqi/AP1400-2-HW1/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/buxiangqi/AP1400-2-HW1 /home/buxiangqi/AP1400-2-HW1 /home/buxiangqi/AP1400-2-HW1/build /home/buxiangqi/AP1400-2-HW1/build /home/buxiangqi/AP1400-2-HW1/build/CMakeFiles/main.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/buxiangqi/AP1400-2/AP1400-2-HW1/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/buxiangqi/AP1400-2/AP1400-2-HW1 /home/buxiangqi/AP1400-2/AP1400-2-HW1 /home/buxiangqi/AP1400-2/AP1400-2-HW1/build /home/buxiangqi/AP1400-2/AP1400-2-HW1/build /home/buxiangqi/AP1400-2/AP1400-2-HW1/build/CMakeFiles/main.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/main.dir/depend
 

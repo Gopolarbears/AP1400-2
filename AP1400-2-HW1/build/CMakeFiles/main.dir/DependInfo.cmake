@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/buxiangqi/AP1400-2-HW1/src/hw1.cpp" "CMakeFiles/main.dir/src/hw1.cpp.o" "gcc" "CMakeFiles/main.dir/src/hw1.cpp.o.d"
-  "/home/buxiangqi/AP1400-2-HW1/src/main.cpp" "CMakeFiles/main.dir/src/main.cpp.o" "gcc" "CMakeFiles/main.dir/src/main.cpp.o.d"
-  "/home/buxiangqi/AP1400-2-HW1/src/unit_test.cpp" "CMakeFiles/main.dir/src/unit_test.cpp.o" "gcc" "CMakeFiles/main.dir/src/unit_test.cpp.o.d"
+  "/home/buxiangqi/AP1400-2/AP1400-2-HW1/src/hw1.cpp" "CMakeFiles/main.dir/src/hw1.cpp.o" "gcc" "CMakeFiles/main.dir/src/hw1.cpp.o.d"
+  "/home/buxiangqi/AP1400-2/AP1400-2-HW1/src/main.cpp" "CMakeFiles/main.dir/src/main.cpp.o" "gcc" "CMakeFiles/main.dir/src/main.cpp.o.d"
+  "/home/buxiangqi/AP1400-2/AP1400-2-HW1/src/unit_test.cpp" "CMakeFiles/main.dir/src/unit_test.cpp.o" "gcc" "CMakeFiles/main.dir/src/unit_test.cpp.o.d"
   )
 
 # Targets to which this target links.

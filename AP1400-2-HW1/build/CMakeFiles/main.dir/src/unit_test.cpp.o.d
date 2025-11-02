@@ -1,5 +1,5 @@
 CMakeFiles/main.dir/src/unit_test.cpp.o: \
- /home/buxiangqi/AP1400-2-HW1/src/unit_test.cpp \
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/src/unit_test.cpp \
  /usr/include/stdc-predef.h /usr/local/include/gtest/gtest.h \
  /usr/include/c++/11/cstddef \
  /usr/include/x86_64-linux-gnu/c++/11/bits/c++config.h \
@@ -292,4 +292,4 @@ CMakeFiles/main.dir/src/unit_test.cpp.o: \
  /usr/local/include/gmock/internal/custom/gmock-generated-actions.h \
  /usr/local/include/gmock/gmock-more-matchers.h \
  /usr/local/include/gmock/gmock-nice-strict.h \
- /home/buxiangqi/AP1400-2-HW1/include/hw1.h
+ /home/buxiangqi/AP1400-2/AP1400-2-HW1/include/hw1.h
